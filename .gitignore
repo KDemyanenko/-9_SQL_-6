@@ -1,0 +1,7 @@
+echo "venv/
+__pycache__/
+*.db
+*.duckdb
+target/
+dbt_packages/
+logs/" > .gitignore
